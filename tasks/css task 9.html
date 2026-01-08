@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    </head>
+    <style>
+           .main{
+            display: flex;
+            flex-wrap: wrap;
+            height: 60px;
+            width: 210px;
+            transform: translate(120px);
+            position: relative;
+            left: 400px;
+            top: 200px;
+            }
+          .button{
+            height: 60px;
+            width: 210px;
+            background-color: white;
+            color: black;
+            border-radius: 50px;
+            }
+          .btn1{
+            height: 60px;
+            width: 210px;
+            background-color: rgb(19, 86, 145);
+            color: aliceblue;
+            border-radius: 50px;
+            position: relative;
+            bottom: 60px;
+            z-index: -1;
+            background-image: url(./America\ -\ Copy.jpg);
+            }
+    .main:hover .btn1{
+            position: relative;
+            left: 70px;
+            transform: translate(95px);
+            transition: 1s;
+    }
+
+
+</style>
+<body>
+    <div class="main">
+    <button class="button">Call Us</button>
+    <button class="btn1">(1234567890)</button>
+    </div>
+</body>

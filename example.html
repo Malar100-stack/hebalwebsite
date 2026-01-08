@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P.K.M Construction Company</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
+        body{
+            background-image: url(./future.jpg)  ;
+            width: 1000px;
+          /*  background:#f8f5f5;*/}
+          
+        header{
+            position:fixed;top:0;left:0;width:100%;padding:20px;
+            display:flex;justify-content:space-between;align-items:center;
+            background:rgba(0,0,0,0.7);color:#fff;z-index:1000;
+            
+        }
+
+        #logo{
+            height: 60px;
+            width: 70px;
+            border-radius: 80px;
+        }
+        header h2{font-size:24px;font-weight:bold; position: relative; right: 350px;}
+        nav a{
+            color:#fff;margin:0 15px;text-decoration:none;font-size:16px;
+        }
+        nav a:hover{color:#ffcc00;}
+
+        section{padding:80px 40px;}
+
+        /* HOME */
+        #home{
+            height:100vh;
+            width: 1559px;
+            background:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') no-repeat center/cover;
+            display:flex;justify-content:center;align-items:center;text-align:center;color:white;
+        }
+        #home h1{font-size:60px;text-shadow:2px 2px 10px #000;}
+        #home p{font-size:22px;margin-top:20px;  color: #070600;}
+
+        /* ABOUT US */
+        #about{
+          /*  background:url('https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc') no-repeat center/cover;*/
+            background-attachment:fixed;color:#fff;
+             width: 1559px;
+             text-align: center;
+        }
+        #about h2{font-size:36px;margin-bottom:20px;text-shadow:2px 2px 10px #000;}
+        #about p{margin-bottom:20px;font-size:18px;line-height:1.6;text-shadow:1px 1px 5px #000; width: 700px; position: relative; left: 350px;}
+
+        /* SERVICES */
+        #services{background-image: url(./our\ service.png);
+                 height: 600px; 
+                  width: 1559px;
+                  backdrop-filter: blur(10px); 
+                 }
+        #services h2{  text-align: center;  
+                     color: rgb(245, 244, 244);
+                      font-size:36px;
+                      margin-bottom:30px; 
+                     }
+      
+        .service-box{
+            display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+        }
+        .service{
+            background:#fff;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.2);
+            padding:20px;text-align:center;
+        }
+        .service-box h3{
+            color: #ecf0f1;
+        }
+        .service h3{margin-bottom:10px; }
+        .ser1{
+           text-align: center;
+            border-radius: 5px;
+            height: 90px;   
+           backdrop-filter: blur(10px);
+           
+        }
+        
+       
+        .serimg1 img{
+            height: 300px;
+            width: 400px;
+            border: 5px solid white;
+            border-radius: 5px;
+            position: relative;
+             top:95px ;
+             right: 460px;
+            
+        }
+      
+       
+         .service2{
+             text-align: center;
+             border-radius: 10px;
+             height: 90px;
+            backdrop-filter: blur(10px);
+            position: relative; 
+             right: 510px; 
+             
+         }   
+        
+        .serimg2 img{
+            height: 300px;
+            width: 400px;
+            border: 5px solid white;
+            border-radius: 5px;
+            position: relative;
+             bottom: 230px;
+            left: 530px;
+        
+             
+         
+        }
+     /*  .service2:hover .serimg2{
+
+  potion: relative;
+ right: 400px;
+ bottom: 440px;
+    transform: translate(500px);
+    transition-duration: 0s;
+}*/
+         .service3{
+           text-align: center;
+            border-radius: 5px;
+            height: 90px;
+           backdrop-filter: blur(10px);
+             position: relative;
+            bottom: 325px;
+            left: 480px;
+           
+              } 
+        .serimg3 img{
+            height: 300px;
+            width: 400px;
+            border: 5px solid white;
+            border-radius: 5px;
+            position: relative;
+             bottom: 230px;
+           
+        }
+        .service3 p{
+            position: relative;
+            top: 20px;
+        }
+        .service2  p{
+            position: relative;
+            top: 20px;
+        }
+       
+      
+        /* PROJECT */
+        #projects h2{text-align:center;font-size:36px;margin-bottom:30px;  width: 1559px; color: aliceblue;}
+        .project-gallery{
+            display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+        }
+        .project-gallery img{
+            width:100%;height:250px;object-fit:cover;border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.3);
+        }
+      
+        /* CONTACT */
+        .contact{
+            background-image: url(./service3.png);
+          width: 1559px;
+         text-align: center;
+        }
+        #contact h2{text-align:center;font-size:36px;margin-bottom:20px; color: #f5f6f7;}
+        .contact-box{
+            max-width:600px;margin:auto;background:#fff;padding:30px;border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        }
+        .contact-box input, .contact-box textarea{
+            width:100%;padding:10px;margin:10px 0;border-radius:5px;border:1px solid #ccc;
+        }
+        button{
+            padding:10px 20px;background:#000;color:#fff;border:none;border-radius:5px;cursor:pointer;font-size:16px;
+        }
+        button:hover{background:#ffcc00;color:#000;}
+       /* .home #h1{
+            
+              font-family: var(--ff-lora);
+              letter-spacing: 0.5rem;
+                color: whitesmoke;
+              text-align: center;
+               z-index: 1;
+               padding: 4rem;
+               margin-bottom: 150px;
+       }*/
+        /* Dark Mode */
+    .dark-mode {
+       --bg-color: #2c3e50;
+       --text-color: #ecf0f1;
+       --nav-bg: rgba(0, 0, 0, 0.8);
+       --button-bg: #0066cc;
+      }
+      p{
+        color: #000;
+      }
+      header{
+        backdrop-filter: blur(10px);
+
+      }
+      .about,p{
+        color: #f0e796;
+
+      }
+        
+    /*  #ser1{
+        height: 180px;
+        width: 410px;
+        position: relative;
+        bottom: 80px;
+        z-index: -1;
+        border: #eee8e8;
+      }*/
+      .contact-box{
+        position: relative;
+        left: 320px;
+        text-align: center;
+        background-image: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQA9QMBIgACEQEDEQH/xAAbAAACAwEBAQAAAAAAAAAAAAAABQMEBgIBB//EAEMQAAIBAwIEAwQHBQYFBQEAAAECAwAEERIhBRMxQSJRYRRxgZEGIzJCobHBFTNSctEkNENi4fCCksLT8TVTY3OyFv/EABYBAQEBAAAAAAAAAAAAAAAAAAABAv/EABYRAQEBAAAAAAAAAAAAAAAAAAARAf/aAAwDAQACEQMRAD8A+40UUUBRRRQFFFFAUUUUBRRRQFFFFB47BVLMQFG5JPSl11xmwtgS9wrYz9jfpVq+ggu7Sa2ukDwSIVkU5AKkb1kuIw2aM6xuXQ6eX5BdI79T8fxqaG3CPpFHevcc2NoUWYpEzZAYAD023z8MU+UgjIIIrMcDWFeFlLqHQvNbD/dxkd+3l2pktrc2vjsptadTE++fcaYG2aKSW3FxAhXiZETgks/RV36e71p0DVHtFFFAUUUUBRRRQFFFFAUUUUBRRRQFFFFAUUUUBRRRQFFFFAUUUUBRRRQFBoooM79JzIXh0TSxIkbljq0xnpjJzvjB2360ruZIoLSKCFoUMaKNMEeSNv4v6U3+kMZ3kJZVWNss26Dz8NJrYJ7GVluo08ChY7dc527moL3CbpbPhjS3PNgjMjYLtrjc6vwpjw6+gvYzJbO0eTvG6kD5Hcfr2zWd9tvRw+K1swsZSVcOzZ1hpNwR5b0yu7MmSMzvJazrurI/hPmO+3+lFMuIxRT2kizxhJeivjPXyP6VSgvr/hur9pASWcSg8/OT03yPT/fc1Gt3eQo8dysUlucYfOM79PI+/b3VbMuqECBSEO2iQ4z6Z7fKiGtleQ31rHc2zh4ZBlWHQirFUuFDTYwLgrhBsau1QV5moL27isoDPcErGCASFJ6nA2FKLvjbTcteHRTZ5ilpHj0qV8tyKB28gVkDYGo4HyJ/Sui2OvfpWYuHveIKBPJyiis68rbGVI6Y8ie9XkkklUmfiBVVAy0QUb9+xx86BwsisxUdR1roHNZK34j7HxS4S3kkuoDGjSZcyN3GV39223WtTazLPbxypnS6BgCN9/OglooooCiiigKKKKAooooCiiigK8zXtKvpGC/CJlEzxEsmHRiDswJ6egNAv4j9JJIrq7tbeMRtbKC0kwyCSdgMem+9RWvEr2SUxT8QCTsSVQRgAAY9PWs/sFkWGA4YDc7n7b5OT3O46n7NaPiDLJxWEsml1TBSRtGenRhUonueI8VtUCGOCXXnTMNtGBnde/wq3acRupJHEsClBcGHUjbjC5yQfXypEWlkuuQ3NSMHGAAW3U5O22Bt6+oqkt/eex6/aQHZxOQkQAycHG5O1KN4jah399d1iJ7+/uCEuGlMQ1AgHR91sfZGNsZ69qfNdXVsqDHNVyoAbZgCcdeh/D41RX+kKeNZGj2ETEyMdYX/AIf6UlRv7KEjOrITUIU2AAOBqPzpx9IzypS4iAPKOJQ++fRcUrmEjLGkss0mUHgij0KQMefvqKrQQ80WyNBkNKmeY/kw6dd6s8TYQ8akUyXUCh9WpzsCVxkb+IdsYNR2KnmcP8EZzKP3knr2267VZ4oki8WLhLiIB9pCTIB4ewB/P5UDO8HJ4f7TBKVm8B8kkOQOnr+VLkvUjcxOrQKxKgHxR7DPX7u3wpxxDX+ywckA8vZxkHLD5UhDKIpCfArk7N4lxyj3/wB+6g0/CnMtrHLgBNPhAOfjnvV1iQpIGT5VmuDArxSOKENHFypDoD5TYx7j8fnWkchVJOwAzRCI8Tk4tbJ7PZzJGwSUPNhcAEHpVK+5kMJQPHqOkZQ5K5IGdvLrV22xFw+PCICUVQJDkgADtXEqtIUQyNpLgkJGFHX1zQemzIhQM0zZGrZVUjPTc717Lw6CCILJHHqO7GSTPxI2qWSeFnDO43bZZJMbD3ZqvNcCR9cK6h0Aji1EfE/0oKPs8Sz6rblKV3PI8OxDAg/xDOPkDWk4NNHNw6ExNqCIEJxjcDekRkm9sENzC6asaTLjc79MD/zTrgmoWYV2LEHAyoG36j1oGNFFFUFFFFAUUUUBRRRQFFFFBw7rGrM7BVUZJJwAPOsXxK+uOJW04eWVBzVCRRqAY8Oo37k9fhWt4iuqxuVIyDE+xXVnby71hYP7u6kggy777faHvP5++po84dYyNaO4uWyZtLakOnGx6jcbk7Enqa0fElmivYZZJNIZXUGNdXl1Hw7Uu4f/AHOY6wSs2cqxXICr86afSXI9jcDJDNuDgjbrUUqthE16SssHRiyoGU5C9x+hpWHmlxa+zSjUukcvLEDYZ26A/hVvhshbIR5dOGB0sHAzjbONh8cnFS8IDHiLhs+CMAAJnsP6+VBVhii021xNHcOJULgtPlhlDjofdWrvMD2aMdnT5ZH9KRXkjJb2SDUWjiSMHWMfYOdhTy43mhyP8RKqKvH8G4xGYuaYjsm0nz8v9aqFfaRkx3UmMZLNoG+KtfSOTM3KL6hym+q5ZGrP+ffH+/OqJZ+QpNtOdSjPOkwNvQe+ghsIeXNaDlwppmKkH+Y1b4lGx4nqFsyNnAlifLDb7p+769B76jtAvPtgWgBEh6rqGNTetF9Cf2oSlrEwJJPIl0lsAdOm+/8ArQNeJLjhw0qwLNENSHOfGvUefupI4HJbl9OWV1R9/qTkkd6e3qhrHKgFtSd9Lg6h8DSSQLym1EZ0aRqGk/uj3oph9HQh4jOycstpOorscbdR2ppx95E4JfNAxWUQPoYDOGxtVLgKsL251F+gxqUDamPGN+G3Az1QjriiMb7NxLQol4hclFZtIyqbZA+6B59xUlhZrzl5k/M8WkKSX6hO3z+dSatRzhMHJA0lju6d/jVmAyrNCq84hSDhQAMn/wACoputpGiBY4DvsGWJRj/m3r2SJnmEZAAQZbmSkg+W3SpGATOoKFQaQJZ9P5ZqGJVCbtbgsc45Zf8AHNaQt4xGMEQqxeMAj2TGxOeo/X9K9+jM0ntxiMrmFrVCqdV1ZbJ81JGMiueP8sRMWeEKUAHPjKDr2IqT6OZN6C2rUbVCTkdN8Z/i9CKg0or2vBXtUFFFFAUUUUBRRRQFFFFBU4oVFhcl9OnlNksSBjHcjesPbhmhYkklpx2DZ3H3sHPv3rc8QOm1mPQ6cAhgp+ZrEWgUKVYZzcb5XJ+0Ow2/Opov8MLtZ3OMkc44GgYHgTtgYpl9JQuLXXpyS+NTYz4ew6UtsVBs5PCN3zkod9l6HA228qa8eIMdurDYluj+nr1opNYxlpl1RlnMbNqaNWI2G+Rt8cA1JwgA30hMeUCqdTRk5wBkZ6V5wyNRNGVUKFjYgcrT2HkcdzvjvXvC9pLlyy50gYy2eg8qAcP7Pa8zWo0A9FUfZ9+fxpu5LvCwP30Pw6Unvo9MMTacsi9RF/lPnTg/ZgP/AMif7/GiIfpCxSdSxk0BCRrAEY/4vOlt1Eqxq8kEecDxT3BOfcDTP6RMRn6uQ/Vt4mYcsY9M9fhS1vE2kpaRYGctKWPftRXVrIiXduBJCBzMAgZA8R7Z9a94gkbcS3NnKzOQIxJoJ2Hl3oR2F5bDmrnmgZRNsZB715xPkniMgaawcux1I6lA2ANmIyc+VA6vmItAp0k60AWVdJ+0Oh70ll+riYFiqBPvjUu8Xn2pzeZjsgok0AaPCy6l+0Oh7ikkasIywDKVT7cLagDo222/Kga/R1fr7hgBggYKtlT7hTHi/wD6dPj+Glv0d/vN1goThc+DS3frTXiS67GZemVPfFEZaKMsy5LaQCTuB95K7gEPPi1chnaQEh3LNjt7q7WNeUgBQs/+Qkgakqa3L+2xACcgEBQoVRsT548qKZsDpSJcb7nTATkf+ak+tJz/AGjbsAij+tcsT4mIBPQcyfH5A965ZI9ADG3z5NmX8yKqKHGFm5cgQ3Abl78srKTvtlT0+FRfRkf2iPGMC3UEKudJ3z/IfSvONcrlvg2u6YGpTF3HQg7119H8i7TUd+QoGpt+/QjZx79xUGlFe14K9qgorzPrXLOq/aYA+poO6KjWZGzpOceVeUEtFFFAUs4txiLhrRI8U0kkxxGsa7E+Weg6VavruK0EZm14kfQNIzvgnfy2B3pDxi+huTEyMByskHWCSdu3uB71BPNxlZrWRLq0mtmY6QZFV1yGxuQcDp3xWdsj9XCJX+1Mp8R0gnOdh1+eacWru9lzTBOGZeZrDBhgnuNWO/8AFmlHDscmEjwrrJ1AgA9e5I/Ooq/w5tNkwJC4lAycx5+z22z1+NNfpHjRASuR484PXby7+6lnCyTaHAYfXDwrIrD7vr+VMPpTIY4rdljDNqYYJwOnntVCrhp0ThNPQMQBrXHgH3ScfhiuuHyD2mWPwjwajrYgHAG2POjhT5nZcp9hsYmYg+Edj+XpRw1gt1cnURmEYBk0jG3aoC9X6iIgLsp6Qse3mffThftQjtzF2pPeMnKQM48KbDWzb4Pp6U6XaO2B/wDdH6D+tVEP0kyis6pjMbAvqz2/hNL4tESPLzeHRDZcjxZJq59JTGJlMnsoJibDMCX7eVVFn1W6qL63UaS/1MBJ6dO9B0H1Xls6SN+/3KR7fLBo4ndIt439ttwyucpPbnQuQPtH8jkVzEdU1sxkmc+0AZEZB6j0qxxS6Zbth7a4wejW5dRt/vegY3mfYc5kRTp+wQyncef6UnDKUOdHiO+5Q/ZHSm16C3D88ttwnjjbb7Q7Ej8qSxyNql+twusACReuy+6inPAdQknDczAC4L49fL9aY3gzbuASNuwzSz6O51T5EfRPsN/N27Uzvf7rIMgZGN6qM+0bFQWDeBAN5Ns5WuIkhjuYcm2Enqcnq39amm5ZKDbYa2YRavKuUlk9riObjQOmkqo6t2JH5VFN8gEaCuld8i3Y0fWdVe52/giRfzFDE6cnAY/xT6cfKopGiVTq9n9zSs9VFDi5kAP1l4mlMk8pZc/DGx7+vSuPo6QZ4zE2VMYDcsbZ8X2gfs1HfgDPKWIsUz9TJySRrHU96l+j0byTRSlT4IxnmjxDJboRsag0MraI3ZQSQCcDvWXu/pDPPOVsFkVF7rCZST0IIXOMGtXSpGcWsrLuVaUjfodTedUJo5+JyeIxXsmrsx0L+hqQQcTkOUtoF/8AsZ5D8ia5tuL303EYLeQW6q74bQxycMR5elVON3nEk4nfw2t20caKX2Un7sf9TUVqOFRXUNuVupNTZ8IRFVVHoB/WipOHqRaoZHZ2PVjtmiiLlFFeN0qhTx8pIltHka+bqCE9fA4rKcS2RUa4V8OdtIATwjy69ab8UDPxws58MZCqepUFe21KXimmy+yMzsAOcFxtgZx/LUF+y4gicMzHAWQQiNWDKvTHcEHtS+wwsULLgNrxk5bue5P61PaRXENn7OZASFyTHckHHv0/rUEW0EIILLzv8SQgfaPdMmoplwwMbN8jOJVO6av4e4Y004+APZhkA+PG5Hb3j8aXcIH9jOQrfXLjTO+Oi9M9aY8fEipbmFpVOpshG67erD86oVcJxJegI7N9W+4lDj7Pnj8M1zZZe6dFJ/djGMZ9+4NW+FLNJfytI7kcpmAeIDyH2t/zqja7yPsMCHYmPVvRFi6YNEFLMx0YALg+fYVfN1GLmCGTwFcMSwwAPf7zSO4dwGiDER53GgHHwbp1Par0kWizilt459TAAmLlqcemGFBb47c27nCXVqfq2XTjURn1qBLl2jOLl949ICWx8vdSmOWRbl3ea8VRGy4Mskvl93JFMRK5UKbm/II6CHH6UV1DITJbammz7T94AHrTO5hkknLJxCeJwdg8QKjb3D86UQEB4Ceef7V944P2sVolBEjnM66T3Abt6URWvsSWjqnIlYFRlHweo7UmjyjHImXU3bDDtT3iGHtnEhRun72E+YpGkPRkiQjG3LlKY2HagafR5gXnw2fCmfqyp+9TW7yLdyOoGaR8PvYeHBzdtKC5VUViGJ6nbH61cm4ta3CvbpzNbJkaoyBvnG/wqhZMQFJdlUvgAPKdxXEKobuIZgycdFL92rsoxIUa9lAGmPG9SmOVbyAAXBAx95B3b19agbZBJOVwOmIDVeR2eVUjkuCAfuooBPyqaZmSIAczUdhqlA/Kqka4UMQOne5YeH4dyaop8TYM78zJURkAzw6x1HlU/wBFdIhYJy8BF/dk4+033e1V2TXM+lpEBj3aG4JxlgO9dcJv7Wx1teXBQMihTKmCcM3fG9QaU0tVC1hKAcZabsT99q8bj3Dh9mbUMgEhG2z8K9jKtw92GGX61s9sam8qozloD+2LVVBxzCemPvZ/WovpA3J4txEOxCvBqGXUfdQfpRw6a2k4zbaFjySx+yf4vUVLx6HTxeZkC6GgAyEJHby91ZGtsmHssffbsc0V5ZMfZIsg5x5EUVoWq8zSee54g8s6IYY0hywZWyzDfbBGKpvx15nDRxOECdTlRqzjY437f61BxeBjxu5GlseA7qMHYdDVeCNllVwT+9H48z+tWea0d297eheVKThY0LHCgg/lSfiEt0LSV4T7O8TRyqjbM41kY8vPOPSgvzL9aiqpDLGm4Ct90bYPuqjBC/JtssAS4YaFC9T5nVXduxmxJFOsxeJV0Np2fA2BG/n8vWuHmmjhtpuQwQaMNknr6Z9aimXC0ZbUeKVxzUGSisBjHcAVf+kAdUgwqMSxG8Bbt5BhSxFeK1UKsQdpNShk3JAGf/zUVzdzTcQPD5BFcYXmhi5wp0jI2Hmc1UW+Frp4i40Rg+zOciNk7r76q2QHtEg8X7rHQkVJDNJZys3s6ahbMB9e+BuPPp1HypZb3AhuJmnubbmJMkSrGzfWIVDah7g2/YEEUE982l9yAGON8j8mFX7hXXh0YXRgDcsmrp5+KqYZpI4gsoUsMltR6Y881008ZgSPmxxEKrL9Ye4PrUVXaC4MbPBqwU1Bo9CdR03AphHDFPCWfis4kzpWMMM9dulXuBzRLwq35iI0undjg9/PrXvEJIjGPq4886MkgDI8Q3qhVbiZoInaG4k+vD6lO2NeT3p3+0LVHkJkul37At28t6g4dLCeHw6pAvhPQnz9BXstxAqku/Y6cqf1oLV1Nqsy6XExVgD44cjGR5AUpSdhkGaE4GBkGPt6k0vdv2hLbxveckrIgtwWIZiN89cdMfKmfLlPD/ao528WRhVBOc4223oju3kaRZD9VkLty5NXn6CpbngVu8DXIuLpX068K6gZG+Nx0qtZM4N6ss5lMb4XOM4C56D3/hQJLu4u2Sa7Mcbs6JGrdQowBj1OetBNb6GlLOF8AydUnuryJle8RzHEd992Pc/5ahtZJY7J1hSeSIb6jp3Ub5zk5/GvJrh7NBPJda/q2YpDpyjdvh1PwoGl04JAZYwMY/dk6RVeSXsphA9LZv60ihvuJ38VqHncyPKTKiacGNWBHbyB3Hp501e8KTpALa41MhcHnINgcY6UHMr4JwY28OAOQwJ8QOxz6UuuLSe44hiOO5jVIt5E3BBZ+xBPyq212/t6LJ9VEg1vzJ1Oxzjt6fjXfFnYlNH3pYVHl0kP9KDySKMQ6pLq4jOpArP4d8gb5FNuFQmDgyRFunMBKDGfE2+KQqA0du7B9RlYhdR0kcw746GmkzTNwhpIpHRkeTAH3vGwxRVHhd5a3V1qt4r5JIFO7mMdTv2PfFScXu4WmkS6gunCwM+sSoAQOo271BbxvFcBVimiLkltMZAI8XfOPL51ansYpSDI05JUg4V+nzqIe2i/UKTr8gBITgUVzwrUlmqlnfBO75z+Ne1oZLjfEBZyTGJbZnUlt58HO+1KE45zz4xeYP2tHKxknft619MaGNj4okPqQDR7PDjHKT/lFSDBf/0H1aBluAiElQVj77+XrVIXlm8iOIrvw9MsuMHt0/3gV9GMaof3CkeiioJBIW2tTo/n3+VIMPHxW1jmEsNvcmUkHSske2PQp8akPHEa3SAW12UTTpBnQEaenRMVshGknh9jJHmfCfnVaW2LHQtuiDzacn9aQZZuNqjo/sd0NLl1L3QGWOQfuetQ2/EIbOSSaHh1zG5dmYm5xu2M/wCHWtMEMakFEx0OI1PzNQJwuwkbK8PtnP8AGIUA9xOKDNTfSUrqke0dcKUJe6UDB37xV5a3lvyI+TbXRCqNJE1tgD36RWq9h5bDl2iArsp5YfSPIfwj0GK9ayMmTPyF2wOao+W+9Bkv2haxyKWivgwXSMzQHA/5K5l4tYRriZbsKBjLy24B7/wVp5Ybe2/wrNWP3owMn5bmiJYnGbfhpkf+KOBUHxOBUCK3+kdqkCiCK5lQbKdUGPmqGum4+JvAbCbB7+0afyjrQTK2My8MTV95ldM/M71BGpOVitEU+TNgn4jNUJU4ysSBBYz4AGB7Ux/KOhuMtKmP2XKQeuq7m/7daOCCUj6yxKD7u+SPwrp7JQxafCjtrnIBPu6VBkJrm3lCiXgkjKq6QRdzdPfy/SrR44yxLH+zrsRjoou5P+3TwyxpKwltdgcBkiGPfkrg1FFLw6KXUzStkbGTKgfI1QmHGoWlEbWV2HZc73kmojp3Tpuamg4vFPK7W9nJM7gB/wC27nB7+GnX9ic8u3iifWc6I1Pzxip5LUGMFkhJG6BjoKH+YYIPqKBHJxS4t41j/ZdyIwuBi7lII8s6ap+1swwOBzMoYkYupupH8lPMaZcG8W3XuqXTux+GasxMI4zy5GZSc5kDOT7tRP50GcinaGbnQcGuEk06Qy3cpIHxSpTxXiZIPsswzsNVxIP+itCksy5WJXCdyAMfrXDLcyuwVnI7ZXIH/Ef60gRftHiAJZrWQtgrkTuf+moZOIzyyK0tjcgqQ4IkJGpRgdv8xrVw212WPiG42UPsK79ivEbWJFJ/yIufxpBjv2hc4iZba4VUyFAkXbO56pXK8dxbvCx4huSTokhIGTnqVGDk1tTBNKdNzBFIcdWUAketdvaxBQDYQDG2oAbe7AzSDCPx6PSpa64mCNxqlttu3pUvAOLxcS4hIW4gyRKq5M91EvfOwX31uILS3fxckYHnk5+Bqb2G1zq9mhz/ACCkENndWDKYrW8hlCddM4cjPnvRVtY1U5WNRnyAFeVRLRRRQFck70UUAQGGCK45ER6oD796KKDxYIhuEFcGzhySwZvRmJA+FFFBQlBa/EBY6fMdfnV6K1iXUuCR60UVBylhCJAxLnHYkYru4t1eNcM6aemhsUUVR6sACqGd39WNd8lR0yPjRRQQ3Fqj+PLA47H+tEUIYqzs7N2JPT3V5RQSNaQSZ5qB/wCbeom4XZHdrdT6HcUUVB09rHGo5H1Q8owAPyrmSxiZMsZCfPWaKKo7SwtkXCxLn+IjJ+dciyg1BipLfxZ6UUVBKkehQ2tz6E7V6Y1LCQglh617RVEgOa9oooPKMUUUBXtFFAUUUUH/2Q==);
+        background-repeat: no-repeat;
+        background-size: cover ;
+        border: 10px solid black
+      }
+      #contact h2{
+        position: relative;
+        left: 300px;
+      }
+      .project-gallery{
+        position: relative;
+        left: 150px;
+        width: 1200px;
+      }
+      /*footer*/
+      footer{
+        height: 110px;
+         width: 1559px; 
+         background-color: #000;  
+         position: relative;
+         
+      }
+      footer{
+        align-items: center;
+      }
+      #logo2{
+        height: 80px;
+            width: 90px;
+            border-radius: 70px;
+            position: relative;
+            top: 10px;
+      }
+      footer h2{
+        color: #ecf0f1;
+        position: relative;
+        bottom: 40px;
+        left: 120px;
+    }
+    #fp1{
+      position: relative;
+      bottom: 70px;
+      left: 140px;color: #ecf0f1;
+    }
+    #fp2{
+       position: relative;
+      bottom: 120px;
+      left: 420px;color: #ecf0f1;
+    }
+    #fp3{
+       position: relative;
+      bottom: 145px;
+      left: 700px;color: #ecf0f1;
+    }
+     .logo3{
+       position: relative;
+      bottom: 160px;
+      left: 900px;color: #ecf0f1;
+    }
+    .logo4{
+    
+       position: relative;
+      bottom: 175px;
+      left: 1200px;color: #ecf0f1;
+    }
+    .logo4 i{
+       
+            margin: 2px;
+            padding: 3px;
+            padding-right: 13px;
+            box-sizing: border-box;
+    }
+
+            </style>
+</head>
+<body>
+  
+    <header>
+        <img src="./P.K.M logo.png" id="logo" alt="" srcset="">  <h2>  P.K.M Construction</h2>
+        <nav>
+           <u> <a href="#home">Home</a></u>
+           <u> <a href="#about">About</a></u>
+           <u> <a href="#services">Services</a></u>
+           <u> <a href="#projects">Projects</a></u>
+           <u> <a href="#contact">Contact</a></u>
+           
+        </nav>
+    </header>
+
+    <section id="home">
+        <div>
+           <marquee> <h1>BUILDING YOUR FUTURE</h1></marquee>
+            <p>Reliable • Durable • Quality Construction Solutions</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2><u>About Us </u></h2>
+        <p>P.K.M Construction Company has been a trusted name in the construction industry, delivering high‑quality structural and architectural works for residential, commercial, and industrial clients. We believe in excellence, innovation, and long‑term durability with every project we undertake.</p>
+        <p>Our team consists of experienced engineers, architects, and skilled workers who ensure every project is completed with precision. We follow international safety standards and advanced construction methods to meet customer expectations and ensure safe, strong structures.</p>
+        <p>From planning to execution, we provide complete construction solutions under one roof. Our mission is to create sustainable, modern, and cost‑effective structures that stand the test of time.</p>
+    </section>
+
+    <section id="services">
+        <h2><u>Our Services</u></h2>
+        <div class="service-box">
+            <div class="ser1"> <h3>Residential Construction</h3><pre>
+                <p>Complete home building with modern designs and 
+         strong structural planning.</p></pre> </div>
+         <div class="serimg1"> <img src="./service 1.png" alt="" srcset=""></div>
+           <div class="service2"><h3>Commercial Projects</h3><pre><p>Office buildings, complexes, and industrial structures
+             with premium quality.</p></pre></div>
+           <div class="serimg2"> <img src="./service2.png" alt="" srcset=""></div>
+            <div class="service3"><h3>Renovation & Remodeling</h3><pre><p>Upgrade your existing building with professional 
+                 reconstruction services. </p></pre></div>
+            <div class="serimg3"> <img src="./service3.png" alt="" srcset=""></div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2><u>Our Projects</u></h2>
+               <div class="project-gallery">
+            <img src="./project1.jpg" id="project1" alt="project1">
+            <img src="./project2.jpg" id="project2" alt="project2">
+            <img src="./project3.jpg" id="project3" alt="project3">
+            <img src="./project4.jpg" id="project4" alt="project4">
+            <img src="./project5.jpg" id="project5" alt="project5">
+            <img src="./prpoject6.jpg" id="project6" alt="project6">
+           
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2><u>Contact Us</u></h2>
+        <div class="contact-box">
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea rows="5" placeholder="Message"></textarea>
+            <button onclick="sendMsg()">Send Message</button>
+        </div>
+    </section>
+   
+     <footer aria-label =" site-footer"> 
+  <img src="./P.K.M logo.png" id="logo2" alt="" srcset=""> 
+    
+  <p id="fp1" style="margin-bottom:6px"> <i class="fa-solid fa-location-dot"></i>Construction<br>123 Builder Lane<br>Chennai, India<br>Phone: +91 98765 43210</p> 
+   <p id="fp2" style="margin-bottom:6px">Email: info@pkmconstruction.com</p>
+ <p id="fp3">  <u>Privacy Policy</u></p>
+  <div class="logo3">©  2025 All rights reserved.</div>
+   
+ <div class="logo4"><i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-facebook"></i>
+<i class="fa-brands fa-linkedin"></i>
+<i class="fa-brands fa-youtube"></i></div>
+     </footer>  
+ 
+
+    <script>
+        function sendMsg(){
+            alert("Your message has been sent successfully!");
+        }
+         const toggleBtn = document.getElementById("mode-toggle");
+  toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+    toggleBtn.textContent = document.body.classList.contains("dark-mode") ? "☀️" : "🌙";
+  });
+    </script>
+</body>
+</html>

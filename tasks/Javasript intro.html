@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <style>
+        p{
+            color: blue;
+        }
+    </style> -->
+</head>
+<body>
+    <!-- JAVA SCRIPT
+    dynamic changes
+    programming language
+    <script>.....</script> -->
+
+<!-- 1..<script>
+        console.log("Welcome to class")         //It shows in same page
+    </script> -->
+
+
+<!-- 2..<script src="./css M1.html">        //It shows other page content
+    </script> --> 
+
+
+<!-- <p id="id"></p>
+<p class="cls"></p>                //body elements
+
+
+    let_block scope                  local scope/globe scope--- value can be alter 
+    const_block scope                                       ---value should be cont
+    var_Function scope -->
+
+<!-- <script>
+    let a=10
+    {
+     let a=20
+     document.writeln(a)//20
+    }
+    let a1=10
+    {
+      var a2=20
+      document.writeln(a2)//20
+    }
+    document.writeln(a1)//10
+    const a3=10
+    {
+     const a2=20
+     document.writeln(a2)//20
+    }
+    document.writeln(a3)//10
+</script> -->
+<!-- 
+<script>
+ output:
+   document.write("hai")
+   document class="writeIN"("HELLO")
+   alert("hello")
+   document.get Element By Id("id").inner HTML:="Its id example"
+   document.get Element By Id("id").style.backgoundcolor=("cls")[0].inner Text="Its class example next line"
+   </script> -->
+
+   <!-- FUNCTION:
+   block of code
+     *add
+     *Sum
+    add()
+    Function add()
+    {
+     document.writeIn("hai")//its print haii
+    }
+    sum(12,18)
+    Function sum(a,b)
+    {
+        document.writeIn(a)//12
+          document.writeIn(b)//18
+             document.writeIn(a+b)//30
+    } -->
+
+
+    <!-- OPERATIONS
+    1.Arithmetic Operators: (+, -, *, /, %)
+    2.Relational Operators: (<>, <=, =>, == , !=)
+    3.Logical Operators: (&&, ||, !)
+       &&- Both condition true return true
+       ||- Anyone condition true return true
+       !- result reverse
+    4.Assignment Operators(=)
+    5.Conditional Operators (Condition) ? (Value if true) : (Value if false)
+    6.Bitwise Operators (&, |, ^, ~, <<, >>)
+    7.Increment/Decrement Operators
+         Examples: A = 5, A++ (6), A-- (4)
+    8.Special Operators ( type_of () ) -->
+
+ <!-- Control Statement
+ Branching - if, Switch
+ Looping - for, while, foreach
+
+Syntax
+if (condition) //true
+{
+Statement // 
+}
+else
+{
+Statement
+}
+
+Example 1:
+if (10<=10)
+{
+document.writeIn("crt")
+}
+else
+{
+document.writeIn("not")
+}
+
+Example 2:
+a = 0
+if (0>a)
+{
+document.writeIn("negative")
+}
+else if (0<a)
+{
+document.writeIn("positive")
+}
+else
+{
+document.writeIn("Zero")
+} -->
+
+<!-- Switch Statement:
+
+1. Multiple case support
+2. Syntax:
+     b = 10 
+    switch (b)
+    {
+     Case 0
+      document.writeIn("Zero")
+      break;   
+    }
+     Case 1
+        document.writeIn("one")
+         break;
+     Case 2 
+        document.writeIn("two")
+     Default:                               //If don't match, it shows "Nothing"
+         document.writeIn("Nothing")
+  -->
+
+<!-- Looping:
+
+ For (1)initialization;(2)(5)condition; (4)increment/decrement)
+ {
+    //Statement(3)
+ } -->
+
+
+
+ <!-- For loop
+ For(var i=1; i<=5; i++)    // i=1 1<=5 i=2 2<=5 i=3 3<=5 i=4 4<=5 i=5,5<=5 i=6 i<=5
+ {
+  document.write (i + "br>"); Output: 1 2 3 4 5
+ } -->
+
+
+
+ <!-- While Loop
+ i = 10, j = 1       The loop is initialized
+ while (i>=j)        The condition for the loop is while
+ {
+ document.write(i)    Inside the loop,is executed.
+ (i--)                The value of i is decremented by 1 in each iteration
+ }
+
+Output:
+    The output of the script is listed as: 10, 9, 8, 7, 6, 5, 4, 3, 2, 1. -->
+
+
+
+<!-- Foreach loop
+<script>
+  const str = ["Mern", "Mean", "Java"];
+  str.forEach(function (course, i) 
+  {
+    console.log(i + " " + course);
+  });
+
+  const num = [1, 2, 3, 4, 5];
+  num.forEach(function (allnum, index)
+   {
+    console.log(index, allnum * allnum);
+  });
+</script>
+
+Output:
+
+- For the str array:
+0 Mern
+1 Mean
+2 Java
+
+- For the num array:
+0 1
+1 4 (2*2)
+2 9 (3*3)
+3 16 (4*4)
+4 625 (5*5) -->
+
+
+Array Definition and Syntax
+
+- An array is a collection of numbers or strings.
+- The default index value starts at zero.
+
+syntax
+ //y=[123,"string"]
+ let a = [100, 200, 300]//a[0]=100 a[1]=200 a[3]=300
+ document.writeIn ("array 1st index:"+a[0]+"<br>")
+ a[0]=500//update value
+ document.writeIn (a+"<br>")//500,200,300
+ document.writeIn (a.join("-")+"<br>")
+ //document.write(a.join("-"))
+  and let b = ["lteq", "software", "putnum"].
+
+Array Operations
+
+- The note explains various operations that can be performed on arrays, such as:
+    - Accessing elements using their index (e.g., a[0]).
+    - Updating elements (e.g., a[0] = 500).
+    - Joining elements into a string (e.g., a.join(", ")).
+    - Sorting elements (e.g., b.sort()).
+    - Reversing elements (e.g., b.reverse()).
+
+Example Code
+
+- The note includes example code snippets that demonstrate how to perform these operations, such as:
+    - let d = [10, 20, 30, 40], sum = 0; for (let i = 0; i < d.length; i++) { sum += d[i]; }.
+    - document.writeIn("sum: " + sum);.
+
+Step-by-Step Guide
+
+
+
+
+    
+
+
+
+
+</body>
+</html>

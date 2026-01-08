@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .main{
+            display: flex;
+            width:75%;
+            margin: auto;
+            padding: 50px 50px 0px 50px;
+            flex-direction: column;
+            background-color: white;
+            border: 2px solid black;
+            flex-wrap: wrap;
+        }
+        .content{
+            display: flex;
+            flex-direction: row;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        .submain{
+            padding:0px 0px 30px 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .footer{
+            place-items: center;
+            place-content: center;
+            height: 40px;
+        }
+        ul {
+            list-style: none;
+        }
+
+        ul li::before {
+            content: '➤';
+            margin-right: 5px;
+        }
+        .tags li::before{
+            content:"";
+            margin-right: 0px;
+        }
+       .links i{
+            /* font-size: 20px; */
+            border:1px solid black;
+            margin: 2px;
+            padding: 3px;
+            padding-right: 13px;
+            box-sizing: border-box;
+        }
+        .tags li{
+            margin-bottom: 10px;
+        }
+        h3{
+            margin-bottom: 15px;
+        }
+        @media only screen and (max-width: 426px) {
+            .content{
+                flex-direction: column;
+            }
+            .main{
+                flex-direction: column;
+            }
+        }
+        @media only screen and (max-width: 1024px){
+            .submain{
+                padding:0px;
+                display: flex;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="content">
+            <div class="submain">
+                <img src="logo t4teq.ico" alt=" " height="100px" width="100px"  >
+                <p align="center">T4TEQ Software Solutions as a “Best<br> Training Company” at a ceremony <br>held in Dwarka, New Delhi.</p>
+            </div>
+            
+            <div class="submain2">
+                <h3>Our Head Office</h3>
+                <ul class="tags">
+                <li><i class="fa-solid fa-location-dot"></i>All Saints Complex,<br>Puthur High Road, Trichy-17</li>
+                <li><i class="fa-solid fa-phone"></i>8883076220</li>
+                <li><i class="fa-solid fa-envelope"></i>learn@t4teq.com</li>
+                </ul>
+            <div class="links">
+                <i class="fa-brands fa-facebook-f"></i><i class="fa-brands fa-instagram"></i><i class="fa-brands fa-youtube"></i><i class="fa-brands fa-linkedin-in"></i>
+                </div>
+            </div>
+
+            <div class="submain3">
+                <h3>Popular Link</h3>   
+                <ul>
+                <li>About us</li>
+                <li>Success stories</li>
+                <li>Popular courses</li>
+                <li>TEQies Land</li>
+                <li>TEQies Says</li>
+                <li>Our Locations</li>
+                </ul>
+            </div>
+
+            <div class="submain4">
+                <h3>Useful Link</h3>
+                <ul>
+                <li>Term of use</li>
+                <li>Privacy Policy</li>
+                <li>Cookies</li>
+                <li>Help</li>
+                <li>FQAs</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+    <div class="footer">
+        <h4>@2025 T4TEQ Software Solution, All Right Reserved</h4>
+    </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    body{
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .card{
+        height: 550px;
+        width: 450px;
+        border: 2px solid black;
+        background-color: rgb(54, 46, 46);
+        border-radius: 20px;    
+    }
+    .img{
+        height: 240px;
+        width: auto;
+        position: relative;
+        animation-name: float;
+        animation-duration: 5s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+    }
+            @keyframes float {
+            0% {
+                transform: translateY(0) rotate(0deg);
+            }
+            100% {
+                transform: translateY(-12%) rotate(-30deg);
+            }
+        }
+        h1{
+          text-align: center;
+          color: white;
+          margin: 10px;
+        }
+        h3{
+           text-align: center;
+           color: white;  
+           margin: 10px;
+        }
+        button{
+            height: 45px;
+            width: 200px;
+            position: relative;
+            left: 80px;
+            
+        }
+        .star{
+            height: 42px;
+            width: 50px;
+            animation: move;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            background-repeat: no-repeat;
+            position: relative;
+            bottom: 42px;
+            left: 300px;
+        
+        }
+        @keyframes move{
+        from{
+        background-image: url(whitestar.png);
+        background-size: 42px 42px;
+        }
+        to{
+        background-image: url(star.png);
+        background-size: 42px 42px;
+        }
+        } 
+        .imgs{
+              height: 100px;
+        width: 100px;
+
+        }
+   
+       .stars:hover{
+      
+            background-image: url(whitestar.png);
+            z-index: 1;
+            
+        }
+  
+</style>
+<body>
+    <div class="card">
+        <img class="img" src="shoe-removebg-preview.png">
+        <h1>Nike X OFF-White</h1>
+        <h3>The 10: Air Jordan 1 off-white-Chicago</h3>
+        <h3>$999</h3>
+        <button>Buy Now</button><div class="star">
+            <div class="stars">
+            <img src="star.png" class="imgs" alt="">
+            </div>
+
+
+</body>
+</html>

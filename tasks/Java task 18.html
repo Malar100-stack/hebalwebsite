@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .form_container{
+        height: 650px;
+        width: 600px;
+        background-color: gray;
+        position: relative;
+        left: 400px;
+        /* top: 20px; */
+      }
+      #registerform{
+        height: 580px;
+        width: 400px;
+        background-color: white;
+        position: relative;
+        left: 105px;
+        top: 33px;
+      }
+      h2{
+        position: relative;
+        top: 20px;
+        margin: 60px;
+      }  
+      label,input{
+        display: block;
+        padding: 5px;
+        margin: 10px;
+        position: relative;
+        left: 15px;
+      }
+      button{
+        display: block;
+        height: 40px;
+        width: 350px;
+        background-color: rgb(26, 24, 24);
+        color: white;
+        position: relative;
+        left: 20px;
+        top: 20px;
+      }
+      .error{
+        position: relative;
+        left: 25px;
+      }
+    </style>
+</head>
+<body>
+    <div class="form_container">
+        <form id="registerform">
+        <h2 style="padding-inline: 25px;">CREATE ACCOUNT</h2>
+          <label for="username"> Username</label>
+          <input type="text" id="username" name="username" required class="in"/>
+          <small class="error"></small>
+           <label for="Email">Email</label>
+           <input type="text" id="Email" name="Email" required class="in"/>
+           <small class="error"></small>
+            <label for="Password">Password</label>
+            <input type="text" id="Password" name="Password" required class="in"/>
+            <small class="error"></small>
+            <label for=" Confirm Password">  Confirm Password</label>
+            <input type="text" id="Confirm Password" name=" Confirm Password" required class="in"/>
+            <small class="error"></small>
+            <button onclick="return validate()">submit</button>
+        </form>
+    </div>
+    <script>
+        function validate(){
+           var n=document.getElementsByClassName('in')
+           var p=document.getElementsByClassName('error')
+           f=true
+           for(i=0;i<n.length;i++)
+           {
+           if(n[i].value=='')
+           {
+           p[i].innerHTML="This field cannot be blank!!!";
+           p[i].style.color="red";
+           f=false
+           }
+           else{
+            p[i].innerHTML='';
+           }
+           }
+           return f
+           }
+    </script>
+</body>
+</html>

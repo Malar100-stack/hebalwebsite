@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login Popup</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+  background:#f8f9fa;
+}
+
+/* Header button */
+.account-btn{
+  border:1px solid #28a745;
+  color:#28a745;
+}
+
+.account-btn:hover{
+  background:#28a745;
+  color:#fff;
+}
+
+/* Login button */
+.login-btn{
+  background:#28a745;
+  border:none;
+}
+
+.login-btn:hover{
+  background:#218838;
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER
+<nav class="navbar navbar-light bg-white shadow-sm px-4">
+  <span class="navbar-brand fw-bold">My Website</span> -->
+
+  <button class="btn account-btn" id="openLogin">
+    Login / Signup
+  </button>
+</nav>
+
+<!-- LOGIN MODAL -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Login to my account</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form id="loginForm">
+          <div class="mb-3">
+            <input type="email" class="form-control" id="email" placeholder="Email" required>
+          </div>
+          <div class="mb-3">
+            <input type="password" class="form-control" id="password" placeholder="Password" required>
+          </div>
+          <button type="submit" class="btn login-btn w-100 text-white">
+            Login
+          </button>
+        </form>
+        <div class="text-center mt-3">
+          <small>New customer? <a href="#">Create your account</a></small><br>
+          <!-- <small><a href="#">Lost password? Recover password</a></small> -->
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// OPEN MODAL
+document.getElementById("openLogin").addEventListener("click", function(){
+  let modal = new bootstrap.Modal(document.getElementById("loginModal"));
+  modal.show();
+});
+
+// LOGIN SUBMIT
+document.getElementById("loginForm").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  let email = document.getElementById("email").value;
+  let password = document.getElementById("password").value;
+
+  // BACKEND CONNECTION (Example)
+  fetch("https://example.com/api/login", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+      email: email,
+      password: password
+    })
+  })
+  .then(res => res.json())
+  .then(data => {
+    alert("Login Success");
+    console.log(data);
+  })
+  .catch(error => {
+    alert("Login Failed");
+    console.error(error);
+  });
+});
+</script>
+
+</body>
+</html>
+    

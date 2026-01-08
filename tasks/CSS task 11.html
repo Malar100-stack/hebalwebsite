@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            height: 350px;
+            width: 300px;
+            box-shadow: 1px 1px 5px black;
+            border-radius: 5px;
+            position: relative;
+            top: 200px;
+            left: 450px;
+        }
+        img{
+            position: relative;
+            left: 50px;
+        }
+        .submain{
+            display: none;
+            background-color: white;
+            height: 350px;
+            width: 300px;
+            position: relative;
+            bottom: 200px;
+            left: 750px;
+            box-shadow: 1px 1px 5px black;
+            border-radius: 5px;
+        }
+        button{
+            height: 40px;
+            width: 120px;
+            position: relative;
+            left: 150px;
+        }
+        .cont:hover .submain{
+            display: block;
+            transition: 5s;
+        }
+        ul li{
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="cont" style="width: fit-content; height: 350px;">
+    <div class="main">
+        <img src="C:\Users\rsmal\OneDrive\Documents\Desktop\web design\full_stack-01.svg" alt="" height="200px" width="200px">
+        <hr>
+        <h2 style="padding-inline: 15px;">Full Stack Course</h2>
+        <hr>
+        <h4 style="padding-inline: 15px;">Development Course</h4>
+    </div>
+    <div class="submain">
+        <h2 style="padding-inline: 15px;"> Full Stack Development Bootcamp</h2>
+        <hr>
+        <h4 style="padding-inline: 15px; margin-block: 0px;">Course</h4>
+        <ul>
+        <li>MERN STACK WEB DEVELOPMENT</li>
+        <li>MEAN STACK WEB DEVELOPMENT</li>
+        <li>PHP FULL STACK WEB DEVELOPMENT</li>
+        <li>PYTHON AND DJANGO FULL STACK WEB DEVELOPMENT</li>
+        </ul>
+        <button style="height: 30px; width: 100px;">Enquiry Now</button>
+    </div>
+    </div>
+    
+</body>
+</html>

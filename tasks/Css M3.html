@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[required]
+        {
+            height: 30px;
+            width: 100px;
+        }
+        input[type="password"]
+        {
+            background-color: bisque;
+        }
+        a[href="https"]
+        {
+            text-decoration:none;
+        }
+        img[src$=".jpg"]
+        {
+            border-radius:50%;
+        }
+        a[href*="onlinegdb"]
+        {
+            font-size:xx-large;
+        }
+    </style>
+    <script>
+        function handleclick(){
+        let texts = document.getElementById("texte").value
+        // document.getElementById("para").innerHTML = "Your name is: " + texts
+        let para = document.getElementById("para")
+        para.innerHTML = "Your name is: " + texts
+        if(texts == ""){
+            para.innerHTML = ""
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- <attribute
+     1,has attribute
+     2,exact match
+     3,first
+     4,end
+     5,middle
+      -->
+     <input id="texte" type="text" oninput="handleclick()" required>
+     <input type="password"name=""id="">
+     <a href="http://t4teq.com">t4teq</a>
+     <!-- <img src="WhatsApp Image 2025-08-12 at 08.49.39_480459ee.jpg" alt=""> -->
+     <a href="http://onlinegdb.com">online</a>
+     <p id="para"></p>
+     <button onclick=""></button>
+    </body>
+</html>

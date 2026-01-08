@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            height: 650px;
+            width: 1125px;
+            background-color: gray;
+            border: 1px solid black;
+            position: relative;
+            left: 150px;
+            top: 30px;
+        }
+        .container{
+            height: 550px;
+            width: 800px;
+            background-color: white;
+            border-radius: 5px;
+            border: 1px solid black;
+            position: relative;
+            left: 175px;
+            top: 98px;
+            text-align: center;
+        }
+        h2{
+            align-content: center;
+            justify-content: center;
+            background-color: rgb(5, 5, 5);
+            color: white;
+            box-shadow: 10px black;
+            border-radius: 10px;
+            height: 60px;
+            width: 250px;
+            position: relative;
+            left: 270px;
+            top: 40px;
+        }
+        button{
+            height: 50px;
+            width: 200px;
+            letter-spacing: 5px;
+            font: 600px;
+            background-color: gray;
+            color: white;
+            border-radius: 5px;
+        }
+        #outputBox{
+            height: 60px;
+            width: 250px;
+            border: 1px solid black;
+            position: relative;
+            left: 275px;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="main">
+    <div class="container">
+        <h2>Alphabetical Sorting...</h2><br><br><br>
+        <b><label for="inputstring">Enter a String</label></b><br>
+        <br>
+        <input type="text" id="inputstring"><br><br><br>
+        <br>
+        <button onclick="SortAlphabetically()">CALCULATE</button><br><br><br>
+        <div id="outputBox"></div>
+    </div>
+    <script>
+        function SortAlphabetically(){
+            const input=document.getElementById('inputstring').value;
+            const letters=input.replace(/[^a-z A-Z]/g,' ');//regx
+            // document.writeln(letters)
+            const lowers=letters.match(/[a-z]/g);
+            console.log(lowers)
+            const uppers=letters.match(/[A-Z]/g);
+            console.log(uppers)
+            // lower.sort
+            lowers.sort;
+            uppers.sort;
+            const result=lowers.join('')+uppers.join('');
+            document.getElementById('outputBox').innerText=result;
+        }
+    </script>
+</body>
+</html>

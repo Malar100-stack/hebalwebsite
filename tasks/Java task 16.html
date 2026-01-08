@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .container{
+        height: 400px;
+        width: 600px;
+        position: relative;
+        left:400px;
+        top: 100px;
+        background-color: gray;
+       }
+       h3{
+        position: relative;
+        top: 30px;
+        font-size: 40px;
+        text-align: center;
+       }
+       #inputText{
+        height: 30px;
+        width: 300px;
+        position: relative;
+        left: 150px;
+       }
+       button{
+        height: 35px;
+        width: 200px;
+        position: relative;
+        left: 200px;
+       }
+       #result{
+        height: 60px;
+        width: 300px;
+        position: relative;
+        left: 150px;
+        background-color: black;
+        color: white        ;
+       }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h3>Find Most Frequent<br>Character</h3>
+        <input type="text" id="inputText" value=""><br><br><br>
+        <button onclick="frequent()">Click to Find...</button><br><br><br>
+        <div id="result" class="result"></div>  
+    </div>
+    <script>
+       function frequent()
+       {
+        const str=document.getElementById("inputText").value;
+        const freq={};
+        let m=0;//count
+
+        for(let char of str)
+       {
+        if(char>='A'&&char<='Z')//caps
+       {
+        freq[char]=(freq[char] ||0)+1;//T 4
+        if(freq[char]>m)
+       {
+        m=freq[char];//1 2
+        //console.log(m)
+        firstMaxChar=char;//T T
+        //console.log(firstMaxChar)
+       }
+       }
+       }
+       const result=firstMaxChar?`${firstMaxChar} (Appears ${m} times)`:" ";
+       document.getElementById("result").textContent = result;
+       }    
+    </script>
+</body>
+</html>

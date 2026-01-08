@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>T4TEQ Blog</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* ====== CUSTOM STYLES ====== */
+
+    body {
+      background-color: #f8f9fa;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    /* Header */
+    header {
+      background: linear-gradient(90deg, #0d6efd, #3a7bd5);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      border-radius: 0 0 15px 15px;
+    }
+
+    /* Blog Card */
+    .card {
+      /* border-radius: 15px; */
+      overflow: hidden;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    /* .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    } */
+    .card img {
+      object-fit: cover;
+    }
+
+    /* Sidebar Cards */
+    .card-header {
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #212529;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    /* Buttons */
+    .btn-primary {
+      background-color: #0d6efd;
+      border: none;
+    }
+    .btn-primary:hover {
+      background-color: #084298;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>Welcome to T4TEQ</h1>
+    <p>Along with collaborative projects and real-world scenarios or both corparate and educational clients</p>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container my-5">
+    <div class="row">
+
+      <!-- Blog Article -->
+      <div class="col-md-8">
+        <article class="card mb-4 shadow-sm">
+          <img src="./photos/t4teq img.jpg" class="card-img-top" alt="T4TEQ Office">
+          <div class="card-body">
+             <p class="text-muted small">January 1, 2025</p>
+            <h3 class="card-title text-primary">Our T4TEQ Journey</h3>
+            <p>
+              T4TEQ Science Solutions was launched in 2017 in Tirunelveli, Tamil Nadu, India. 
+              It evolved from a small training firm into a corporate training and development company
+              registered under the Ministry of Corporate Affairs, Govt. of India, in 2019.
+            </p>
+            <a href="#" class="btn btn-primary">Read More</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="col-md-4">
+        <!-- Search Card -->
+        <div class="card mb-4">
+          <div class="card-header bg-primary text-white">Search</div>
+          <div class="card-body">
+            <form class="d-flex">
+              <input class="form-control me-2" type="search" placeholder="Enter search item">
+              <button class="btn btn-primary" type="submit">Go</button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Courses Card -->
+        <div class="card mb-4">
+          <div class="card-header bg-success text-white">Our Courses</div>
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item">Web Development</li>
+            <li class="list-group-item">Mobile App Development</li>
+            <li class="list-group-item">Digital Marketing</li>
+            <li class="list-group-item">java</li>
+            <li class="list-group-item">Python</li>
+            <li class="list-group-item">Office Automation</li>
+          </ul>
+        </div>
+.
+        <!-- Accreditation Card -->
+        <div class="card">
+          <div class="card-header bg-warning text-dark">Accreditations</div>
+          <div class="card-body">
+            <p>
+              Internationally recognized as an ISO 9001:2015 certified training company 
+              by System and Products Certification. Specializing in IT development and corporate training.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

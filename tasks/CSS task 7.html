@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            /* color: red; */
+            margin: 150px;
+            width: 900px;
+            height: 380px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            background-color: black;
+        }
+        .content{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+            bottom:25px;
+        }
+        .content > img{
+            width: 195px;
+            height: 320px;
+            border-radius: 15px;
+            object-fit: cover;
+        }
+        .container:hover .content {
+            filter: blur(6px);
+            transform: scale(0.95);
+            transition: 1s;
+        }
+        .container:hover .content:hover {
+            filter: blur(0);
+            transform: scale(1.05);
+            transition: 1s;
+            color: white;
+        }
+        .text{
+            position: relative;
+            top: 50px;  
+            left: 10px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 15px;
+            z-index: 5;
+        }
+        .text1{
+            position: relative;
+            top: 50px;
+            left: 10px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 22px;
+            z-index: 5;
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div class="content">
+        <p class="text">Voyage</p>
+        <p class="text1">Japan</p>
+        <img src="./photos/japan.jpg" alt="">
+        </div>
+    <div class="content">
+        <p class="text">Voyage</p>
+        <p class="text1">United State</p>
+        <img src="./photos/USA.jpg" alt="">
+        </div>
+    <div class="content">
+        <p class="text">Voyage</p>
+        <p class="text1">France</p>
+        <img src="./photos/france-eiffel-tower_2x3.avif" alt="">
+        </div>
+     <div class="content">
+        <p class="text">Voyage</p>
+        <p class="text1">Canada</p>    
+        <img src="C:\Users\rsmal\OneDrive\Pictures\Canada.png" alt="">
+    </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: white;
+            margin: 0;
+            padding: 40px;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            background: white;
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+            border: 1px solid black;
+            border-radius: 8px;
+            background-size: cover;
+            background-position: right bottom;
+        }
+        .left{
+            flex: 1;
+            margin-right: 40px;
+        }
+        .left h2{
+            font-size: 28px;
+            margin-bottom: 20px;
+            font-family: serif;
+        }
+        .form-group{
+            margin-bottom: 15px;
+        }
+        .summary-box{
+            height: 200px;
+            width: 300px;
+            border: 1px solid black;
+            box-shadow: 1px 1px;
+        }
+        label{
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input, select{
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button{
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            background-color: #bbb;
+            color: #000;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #999;
+        }
+        .right{
+            width: 300px;
+        }
+        .right h3{
+          font-size: 18px;
+          margin-bottom: 10px;  
+        }
+        
+        #summary{
+            border: 1px solid black;
+            height: 100px;
+            width: 250px;
+        }
+
+        .bus.image{
+            text-align: right;
+            margin-bottom: 20px;    
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <h2>Bus Ticket<br>Booking</h2>
+        <div class="form-group">
+            <label>Enter Your Name:</label>
+            <input type="text" id="busName" value="KPN TRAVELS" />
+        </div> 
+        <div class="form-group">
+            <label>Enter Your Age:</label>
+            <input type="number" id="age" value="18" min="1" />
+        </div> 
+        <div class="form-group">
+            <label>Select Bus Route</label>
+        <select id="route">
+            <option>Trichy- Chennai</option>
+             <option>salem- Coimbatore</option>
+              <option>Madurai- Bangalore</option>
+        </select>
+        </div>
+        <div class="form-group">
+            <label>Select Seat Type</label> 
+        <select id="SeatType">
+            <option value="500">Regular Seat(500)</option>
+            <option value="700">Premium Seat(700)</option>
+            <option value="1000">VIP Seat(1000)</option>
+        </select>
+        </div>
+        <div class="form-group">
+            <label>Select Bus Type</label> 
+        <select id="BusType">
+            <option value="100">A/C Bus</option>
+            <option value="0">Non-A/C Bus</option>
+        </select>
+        </div> 
+        <div class="form-group">
+            <label>Enter Number of Tickets:</label>
+        <select id="ticketCount">
+            <option value="">Selected</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+        </select>
+        </div> 
+        <button onclick="calculateTotal()">Submit</button>        
+        </div>
+        <div class="right">
+            <img src="./photos/Bus.png" alt="bus" height="300px" width="350px" />
+            <p id="summary"></p>
+        </div>
+        </div>
+        <script>
+            function calculateTotal()
+            {
+                const busName =document.getElementById("busName").value;
+                const route =document.getElementById("route").value;
+                const seatPrice =parseInt(document.getElementById("SeatType").value);
+                const busExtra =parseInt(document.getElementById("BusType").value);
+                const Tickets =parseInt(document.getElementById("ticketCount").value);
+                const result=document.getElementById("summary")
+                const total =(seatPrice + busExtra)*Tickets;
+                
+                result.innerHTML=
+                `
+                <u><b>Booking Summary</b></u><br><br>
+                  BusName -${busName}<br>
+                  BusRoute - ${route}<br>
+                  Total price - ${total.toFixed(2)}`
+            }
+        </script>
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
